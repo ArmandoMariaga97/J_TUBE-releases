@@ -3,22 +3,24 @@
 APKs de **J_TUBE** para Android y Android TV. Proyecto educativo y de uso
 personal, sin fines comerciales.
 
-| App | Para | Archivo | Enlace directo |
+| App | Para | Código Downloader | Enlace directo |
 |---|---|---|---|
-| **J_TUBE TV** | Android TV / TV box (mando a distancia) | `J_TUBE-TV.apk` | https://github.com/ArmandoMariaga97/J_TUBE-releases/raw/main/J_TUBE-TV.apk |
-| **J_TUBE** | Móvil Android (64 bits) | `J_TUBE.apk` | https://github.com/ArmandoMariaga97/J_TUBE-releases/raw/main/J_TUBE.apk |
+| **J_TUBE TV** | Android TV / TV box (mando a distancia) | **`4752255`** | https://github.com/ArmandoMariaga97/J_TUBE-releases/raw/main/J_TUBE-TV.apk |
+| **J_TUBE** | Móvil Android (64 bits) | — | https://github.com/ArmandoMariaga97/J_TUBE-releases/raw/main/J_TUBE.apk |
 
-Los enlaces apuntan siempre a la **última versión**: no cambian al actualizar.
+El código y los enlaces apuntan siempre a la **última versión**: no cambian al actualizar.
 
 ## Instalar en Android TV con Downloader
 
 1. En la TV, instala **Downloader** (de AFTVnews) desde Google Play.
 2. Ajustes de la TV → Aplicaciones → Acceso especial → **Instalar apps
    desconocidas** → activa **Downloader**.
-3. Abre Downloader y escribe en la barra de dirección:
+3. Abre Downloader y escribe en la barra de dirección el código:
    ```
-   https://github.com/ArmandoMariaga97/J_TUBE-releases/raw/main/J_TUBE-TV.apk
+   4752255
    ```
+   (equivale a `aftv.news/4752255`; también puedes escribir la URL completa
+   `https://github.com/ArmandoMariaga97/J_TUBE-releases/raw/main/J_TUBE-TV.apk`)
 4. Pulsa **Go**, espera la descarga (~93 MB) y pulsa **Instalar**.
 5. Abre **J_TUBE TV** desde el menú de apps y elige "Mirar como invitado".
 
