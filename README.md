@@ -28,11 +28,11 @@ Para actualizar, repite los pasos 3–4: la app se actualiza conservando los dat
 
 ## Versión actual
 
-**0.3.2**
+**0.3.3**
 
 | Archivo | Arquitectura | Tamaño | SHA-256 |
 |---|---|---|---|
-| `J_TUBE-TV.apk` | armeabi-v7a (funciona en TVs de 32 y 64 bits) | 92,9 MB | `d8e3aba68f67e6a16a5685dcb98ef286bd5709bc1c4727d2d1bfbd751afef7c9` |
-| `J_TUBE.apk` | arm64-v8a | 95,7 MB | `e070e478491745ee01d68d63f299fa1435b9764f01d8be2b8248d26a0cd5f64c` |
+| `J_TUBE-TV.apk` | armeabi-v7a (funciona en TVs de 32 y 64 bits) | 92,9 MB | `3da5d215b184ea97942272931a4d192fe0764267565d21c56d77ef88580d82a1` |
+| `J_TUBE.apk` | arm64-v8a | 95,7 MB | `c7fc5a4c4b71ff1f7e5956bf6b241b09709a35e160c98156b6bcde694fe321b6` |
 
 Requiere Android 8.0 o superior.
